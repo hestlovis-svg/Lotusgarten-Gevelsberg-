@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #1A1210;
+  --color-brand-gold: #D4AF37;
+  --color-brand-red: #BC2F32;
+  --color-brand-paper: #FDFBF7;
+
+  --font-sans: "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-brand-bg);
+    color: var(--color-brand-paper);
+    font-family: var(--font-sans);
+  }
+}
+
+@layer components {
+  .glass {
+    background: rgba(26, 18, 16, 0.85);
+    backdrop-filter: blur(10px);
+  }
+  .gold-text {
+    color: var(--color-brand-gold);
+  }
+  .btn-gold {
+    background-color: var(--color-brand-gold);
+    color: var(--color-brand-bg);
+    font-weight: 700;
+  }
+  .btn-gold:hover {
+    filter: brightness(1.1);
+  }
+  .btn-red {
+    background-color: var(--color-brand-red);
+    color: white;
+    font-weight: 700;
+  }
+  .btn-red:hover {
+    filter: brightness(1.1);
+  }
+  .card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: 8px;
+  }
+  .badge {
+    background-color: var(--color-brand-red);
+    padding: 4px 12px;
+    border-radius: 99px;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+    color: white;
+  }
+}

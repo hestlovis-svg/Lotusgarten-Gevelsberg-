@@ -1,0 +1,6 @@
+{
+  "name": "Lotus Garten Gevelsberg",
+  "description": "Authentic Asian restaurant and buffet in Gevelsberg.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
